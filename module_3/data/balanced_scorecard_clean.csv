@@ -1,0 +1,9 @@
+Level,Perspective,KPI_Description,Target_Metric,Initiative,Program,Year_1_Budget,Year_2_Budget,Year_3_Budget,Program_Budget
+Strategic (Company),FINANCIAL,Increase revenue by 10% annually,Revenue growth rate,Expand into new markets,Develop new products and services,100000.0,200000.0,300000.0,50000.0
+Strategic (Company),CUSTOMER,Achieve customer satisfaction of 95%,Customer satisfaction rating,Implement a customer relationship management (CRM) system,Provide regular customer training and support,25000.0,50000.0,75000.0,10000.0
+Strategic (Company),INTERNAL PROCESSES,Improve efficiency by 5% annually,Process efficiency ratio,Implement a new project management system,Automate manual tasks,15000.0,30000.0,45000.0,10000.0
+Strategic (Company),LEARNING,Increase employee engagement by 5% annually,Employee engagement score,Develop and implement a new employee training and development program,Create a culture of continuous learning and improvement,20000.0,40000.0,60000.0,10000.0
+Operational (Project),FINANCIAL,Complete the project on time and within budget,Project completion time and budget adherence,Hire a qualified project manager,Implement a project management system,10000.0,10000.0,10000.0,5000.0
+Operational (Project),CUSTOMER,Achieve customer satisfaction of 95%,Customer satisfaction rating,Communicate regularly with the client,Provide regular updates on the project's progress,2500.0,2500.0,2500.0,2500.0
+Operational (Project),INTERNAL PROCESSES,Complete the project without any major accidents or injuries,Accident and injury rate,Implement a safety program,Conduct regular safety training for employees,5000.0,5000.0,5000.0,2500.0
+Operational (Project),LEARNING,Provide employees with the opportunity to learn new skills,Number of employees trained on new skills,Develop a training program for employees,Encourage employees to take advantage of training opportunities,5000.0,5000.0,5000.0,2500.0
