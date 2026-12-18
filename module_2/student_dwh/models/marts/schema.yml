@@ -1,0 +1,48 @@
+version: 2
+
+models:
+  - name: shipping_dim
+    columns:
+      - name: ship_id
+        tests:
+          - unique
+          - not_null
+
+  - name: customer_dim
+    columns:
+      - name: cust_id
+        tests:
+          - unique
+          - not_null
+
+  - name: geo_dim
+    columns:
+      - name: geo_id
+        tests:
+          - unique
+          - not_null
+
+  - name: product_dim
+    columns:
+      - name: prod_id
+        tests:
+          - unique
+          - not_null
+
+  - name: sales_fact
+    columns:
+      - name: cust_id
+        tests:
+          - relationships:
+              arguments:
+                to: ref('customer_dim')
+                field: cust_id
+
+  - name: mart_pareto_customer_analysis
+    columns:
+      - name: top_20_pct_customers_count
+        tests:
+          - not_null
+      - name: top_20_pct_revenue_share
+        tests:
+          - not_null

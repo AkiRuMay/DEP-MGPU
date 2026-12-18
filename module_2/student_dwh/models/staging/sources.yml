@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: stg
+    description: "Raw data from the Superstore database"
+    database: superstore
+    schema: stg
+    tables:
+      - name: orders
+        description: "Raw orders data loaded from the Jupyter script."
